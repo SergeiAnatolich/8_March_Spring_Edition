@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Courier New', monospace;
+}
+
+body {
+  background-color: #000;
+  color: #0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.terminal {
+  width: 90%;
+  max-width: 700px;
+  height: 80%;
+  border: 1px solid #0f0;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+#output {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  line-height: 1.5;
+}
+
+#input {
+  background-color: #000;
+  color: #0f0;
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+  width: 100%;
+  outline: none;
+}
+
+/* Стили для полосы загрузки */
+#loading-bar {
+  width: calc(100% - 30px);
+  height: 20px;
+  margin: 10px 15px;
+  background-color: #111;
+  border: 1px solid #0f0;
+  border-radius: 10px;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+#loading-bar::-webkit-progress-bar {
+  background: #111;
+  border-radius: 10px;
+}
+
+#loading-bar::-webkit-progress-value {
+  background: linear-gradient(90deg, #0f0, #0a0);
+  border-radius: 10px;
+}
+
+#loading-bar::-moz-progress-bar {
+  background: linear-gradient(90deg, #0f0, #0a0);
+  border-radius: 10px;
+}
+
+.flower {
+  display: inline-block;
+  margin: 0 5px;
+  animation: grow 1s ease-out;
+}
+
+@keyframes grow {
+  from { transform: scale(0); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.error {
+  color: #f00;
+  font-weight: bold;
+}
+
+.success {
+  color: #0f0;
+  font-weight: bold;
+}
